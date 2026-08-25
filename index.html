@@ -23,9 +23,6 @@
                         primary: '#E53E3E', // Un rojo vibrante para acción y vitalidad
                         secondary: '#1A202C', // Gris muy oscuro/casi negro para el fondo
                         accent: '#F6E05E', // Amarillo para detalles llamativos
-                    },
-                    backgroundImage: {
-                        'hero-pattern': "url('https://images.unsplash.com/photo-1574680096145-d05b474e2155?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80')",
                     }
                 }
             }
@@ -33,7 +30,6 @@
     </script>
 
     <style>
-        /* Estilos personalizados adicionales */
         body {
             background-color: #000;
             color: #fff;
@@ -61,7 +57,6 @@
             box-shadow: 0 10px 20px rgba(229, 62, 62, 0.4);
         }
 
-        /* Animación sutil para elementos al aparecer */
         .fade-in-up {
             animation: fadeInUp 0.8s ease-out forwards;
             opacity: 0;
@@ -75,7 +70,6 @@
             }
         }
         
-        /* Retrasos para animaciones en cascada */
         .delay-100 { animation-delay: 100ms; }
         .delay-200 { animation-delay: 200ms; }
         .delay-300 { animation-delay: 300ms; }
@@ -101,90 +95,76 @@
 </head>
 <body class="antialiased selection:bg-primary selection:text-white">
 
-    <!-- Sección Hero -->
-    <header class="relative min-h-screen flex items-center justify-center overflow-hidden">
-        <!-- Imagen de fondo con overlay -->
+    <!-- Alerta de Urgencia Superior (Gatillo de Escasez y Envío Gratis) -->
+    <div class="bg-primary text-white text-xs sm:text-sm font-semibold py-2.5 px-4 text-center tracking-wider uppercase animate-pulse flex items-center justify-center gap-2">
+        <i class="fas fa-bolt"></i> ¡Alerta Stock Limitado! Envío Gratis + Pago Contraentrega solo por hoy en Colombia <i class="fas fa-bolt"></i>
+    </div>
+
+    <!-- Sección Hero / Portada con Video 9:16 -->
+    <header class="relative min-h-screen flex items-center justify-center overflow-hidden py-16">
         <div class="absolute inset-0 z-0">
-            <!-- Usamos un placeholder impactante de Unsplash centrado en vitalidad/masculinidad -->
-            <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=2070&auto=format&fit=crop" alt="Hombre vital" class="w-full h-full object-cover object-center opacity-40">
-            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/70 to-transparent"></div>
-            <div class="absolute inset-0 bg-gradient-to-r from-black/80 to-transparent"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/80 to-transparent"></div>
         </div>
 
-        <div class="relative z-10 container mx-auto px-4 py-20 flex flex-col md:flex-row items-center gap-12">
-            <!-- Texto Principal -->
-            <div class="md:w-1/2 text-center md:text-left">
-                <span class="inline-block py-1 px-3 rounded-full bg-primary/20 text-primary border border-primary/50 text-sm font-semibold mb-6 fade-in-up">EL SECRETO DE LA VITALIDAD MASCULINA</span>
-                <h1 class="text-4xl md:text-6xl font-extrabold mb-6 leading-tight fade-in-up delay-100">
+        <div class="relative z-10 container mx-auto px-4 flex flex-col lg:flex-row items-center gap-12">
+            <!-- Texto Principal y Llamado a la Acción -->
+            <div class="lg:w-1/2 text-center lg:text-left">
+                <span class="inline-block py-1.5 px-4 rounded-full bg-primary/20 text-primary border border-primary/50 text-xs font-bold uppercase tracking-widest mb-4 fade-in-up">
+                    Fórmula Avanzada 3,000 mg (Piping Rock)
+                </span>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6 leading-tight fade-in-up delay-100">
                     ¿Buscas <span class="text-gradient">erecciones firmes y seguras</span> en cada encuentro?
                 </h1>
-                <p class="text-xl text-gray-300 mb-8 fade-in-up delay-200 max-w-lg mx-auto md:mx-0">
-                    Descubre el poder de NITRIC OXIDE MAX. El vaso-dilatador natural esencial para erecciones más fuertes, mayor resistencia y confianza inquebrantable.
+                <p class="text-lg text-gray-300 mb-8 fade-in-up delay-200 max-w-xl mx-auto lg:mx-0">
+                    Cada mes que pasa sin cuidar tus niveles de óxido nítrico, la rigidez arterial aumenta y tu rendimiento se reduce. No dejes que el tiempo te gane la partida. Descubre NITRIC OXIDE MAX, el vasodilatador natural esencial.
                 </p>
-                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start fade-in-up delay-300">
-                    <a href="#comprar" class="btn-primary text-white font-bold py-4 px-8 rounded-full text-lg shadow-lg flex items-center justify-center gap-2">
-                        COMPRAR AHORA <i class="fas fa-arrow-right"></i>
-                    </a>
-                    <a href="https://www.sotcarga.com/downloads/kaivie%20productos/on.pdf" target="_blank" rel="noopener noreferrer" class="bg-transparent border border-white/30 hover:border-white text-white font-semibold py-4 px-8 rounded-full text-lg transition-colors flex items-center justify-center">
-                        Saber Más
+                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start fade-in-up delay-300">
+                    <a href="#formulario-pedido" class="btn-primary text-white font-bold py-4 px-8 rounded-full text-lg shadow-xl flex items-center justify-center gap-2">
+                        PEDIR CON PAGO CONTRAENTREGA <i class="fas fa-shield-alt"></i>
                     </a>
                 </div>
                 
-                <!-- Indicadores de confianza -->
-                <div class="mt-10 flex items-center justify-center md:justify-start gap-6 text-sm text-gray-400 fade-in-up delay-300">
-                    <div class="flex items-center gap-2"><i class="fas fa-check-circle text-green-500"></i> Fórmula Probada</div>
-                    <div class="flex items-center gap-2"><i class="fas fa-shipping-fast text-blue-400"></i> Envío Discreto</div>
+                <!-- Indicadores de Confianza -->
+                <div class="mt-8 flex flex-wrap items-center justify-center lg:justify-start gap-6 text-xs sm:text-sm text-gray-400 fade-in-up delay-300">
+                    <div class="flex items-center gap-2"><i class="fas fa-check-circle text-green-500"></i> Avalado por Expertos</div>
+                    <div class="flex items-center gap-2"><i class="fas fa-truck text-primary"></i> Envío Rápido y Discreto</div>
+                    <div class="flex items-center gap-2"><i class="fas fa-lock text-yellow-400"></i> Cero Riesgo al Pagar</div>
                 </div>
             </div>
 
-            <!-- Imagen del Producto (Placeholder) -->
-            <div class="md:w-1/2 flex justify-center fade-in-up delay-200 relative">
-                <!-- Efecto de brillo detrás del producto -->
-                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-primary/30 rounded-full blur-[80px]"></div>
-                <!-- Imagen de un frasco de suplemento elegante -->
-                <img src="https://www.sotcarga.com/downloads/kaivie%20productos/frascoon.png" alt="Frasco de Suplemento NITRIC OXIDE MAX" class="relative z-10 w-full max-w-md rotate-2 hover:rotate-0 hover:scale-105 transition-transform duration-500 drop-shadow-2xl">
-                
-                <!-- Badge flotante -->
-                <div class="absolute -right-4 top-10 bg-black/80 backdrop-blur border border-primary/50 text-white p-3 rounded-xl shadow-xl z-20 flex items-center gap-3">
-                    <div class="bg-primary p-2 rounded-full"><i class="fas fa-bolt"></i></div>
-                    <div>
-                        <div class="font-bold text-sm">Fórmula Extra Fuerte</div>
-                        <div class="text-xs text-gray-400">Resultados Rápidos</div>
+            <!-- CONTENEDOR DE VIDEO 9:16 SOLICITADO -->
+            <div class="lg:w-1/2 w-full max-w-sm fade-in-up delay-200 flex justify-center">
+                <div class="glass-panel p-3 rounded-2xl shadow-2xl relative group border border-gray-800 w-full max-w-[320px]">
+                    <div class="absolute -top-3 -right-3 bg-primary text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg z-20 animate-bounce">
+                        🎬 Video Explicativo
+                    </div>
+                    <!-- Contenedor con aspecto vertical estricto 9:16 -->
+                    <div class="relative w-full aspect-[9/16] bg-gray-900 rounded-xl overflow-hidden flex items-center justify-center">
+                        <video class="w-full h-full object-cover" controls autoplay muted loop playsinline>
+                            <source src="http://www.sotcarga.com/downloads/kaivie%20productos/v1.mp4" type="video/mp4">
+                            Tu navegador no soporta la reproducción de videos.
+                        </video>
                     </div>
                 </div>
             </div>
-        </div>
-        
-        <!-- Scroll indicator -->
-        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce opacity-50 z-10 hidden md:block">
-            <a href="#beneficios" class="text-white hover:text-primary transition-colors">
-                <i class="fas fa-chevron-down text-2xl"></i>
-            </a>
         </div>
     </header>
 
     <!-- Sección de "La Ciencia" (Problema y Solución) -->
-    <section id="ciencia" class="py-24 bg-[#0a0a0a] relative">
+    <section id="ciencia" class="py-24 bg-[#0a0a0a] relative border-t border-gray-900">
         <div class="container mx-auto px-4">
             <div class="text-center max-w-3xl mx-auto mb-16">
-                <h2 class="text-3xl md:text-5xl font-bold mb-4">¿Por qué falla el <span class="text-primary">motor</span>?</h2>
-                <p class="text-gray-400 text-lg">
-                    Con la edad y el estrés, los niveles naturales de NITRIC OXIDE MAX en tu cuerpo disminuyen. Esto restringe el flujo sanguíneo, afectando directamente tu rendimiento cuando más importa.
+                <span class="text-primary font-semibold tracking-wider text-sm uppercase">Anatomía de la Firmeza</span>
+                <h2 class="text-3xl sm:text-5xl font-bold mt-2 mb-4">¿Por qué falla el <span class="text-primary">motor</span> con la edad?</h2>
+                <p class="text-gray-400 text-base sm:text-lg">
+                    Imagina que los vasos sanguíneos son mangueras. Con el estrés y los años pierden flexibilidad. NITRIC OXIDE MAX activa la vasodilatación natural.
                 </p>
             </div>
 
             <div class="grid md:grid-cols-2 gap-12 items-center">
-                <!-- Gráfico/Ilustración del flujo sanguíneo -->
-                <div class="relative rounded-2xl overflow-hidden border border-gray-800 shadow-2xl group">
-                    <img src="https://images.unsplash.com/photo-1559757175-9b7bc73e9365?q=80&w=800&auto=format&fit=crop" alt="Flujo Sanguíneo" class="w-full h-auto opacity-70 group-hover:opacity-100 transition-opacity duration-500">
-                    <div class="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] to-transparent"></div>
-                    <div class="absolute bottom-6 left-6 right-6">
-                        <div class="flex items-center gap-4 mb-2">
-                            <span class="w-3 h-3 rounded-full bg-red-500 animate-pulse"></span>
-                            <h3 class="text-xl font-bold">Flujo Sanguíneo Optimizado</h3>
-                        </div>
-                        <p class="text-sm text-gray-300">NITRIC OXIDE MAX es el mensajero principal que relaja los vasos sanguíneos (vasodilatación).</p>
-                    </div>
+                <!-- Imagen real del flujo sanguíneo proporcionada -->
+                <div class="relative rounded-2xl overflow-hidden border border-gray-800 shadow-2xl">
+                    <img src="https://www.sotcarga.com/downloads/kaivie%20productos/1.jpg" alt="Flujo Sanguíneo" class="w-full h-auto">
                 </div>
 
                 <!-- Explicación -->
@@ -211,156 +191,44 @@
                         </div>
                         <div>
                             <h4 class="text-xl font-semibold mb-2">Con NITRIC OXIDE MAX</h4>
-                            <p class="text-gray-400">Las vías se abren, permitiendo un flujo masivo de sangre oxigenada. ¿El resultado? Erecciones más completas, firmes y duraderas.</p>
+                            <p class="text-gray-400">Las vías se abren, permitiendo un flujo masivo de sangre oxigenada. Erecciones más completas, firmes y duraderas.</p>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- NUEVO: El Papel de NITRIC OXIDE MAX (Info de la imagen integrada estratégicamente) -->
+            <!-- Respaldo Científico -->
             <div class="mt-24 pt-16 border-t border-gray-900">
                 <div class="text-center mb-12">
-                    <span class="text-primary font-semibold tracking-wider text-sm uppercase">Respaldo Científico</span>
+                    <span class="text-primary font-semibold tracking-wider text-sm uppercase">Respaldo Médico</span>
                     <h3 class="text-3xl font-bold mt-2 mb-4">Su papel como <span class="text-white border-b-2 border-primary pb-1">Vasodilatador Maestro</span></h3>
-                    <p class="text-gray-400 max-w-2xl mx-auto">La biología es clara. Así es exactamente como NITRIC OXIDE MAX transforma el ecosistema de tu cuerpo para optimizar tu rendimiento:</p>
                 </div>
                 
                 <div class="grid md:grid-cols-3 gap-8">
-                    <!-- Punto 1 de la infografía -->
-                    <div class="bg-gray-900/40 border border-gray-800 p-8 rounded-2xl relative overflow-hidden group hover:bg-gray-800/60 hover:border-gray-600 transition-all">
-                        <div class="absolute -top-4 -right-4 p-4 opacity-5 text-8xl group-hover:scale-110 transition-transform duration-500"><i class="fas fa-water"></i></div>
+                    <div class="bg-gray-900/40 border border-gray-800 p-8 rounded-2xl relative overflow-hidden group hover:bg-gray-800/60 transition-all">
                         <div class="w-12 h-12 bg-primary/10 border border-primary/30 text-primary rounded-xl flex items-center justify-center text-xl mb-6 shadow-[0_0_15px_rgba(229,62,62,0.2)]">1</div>
-                        <h4 class="text-xl font-bold text-white mb-3 relative z-10">Relaja los vasos sanguíneos</h4>
-                        <p class="text-gray-400 relative z-10">Reduce la rigidez de las paredes arteriales, facilitando un mayor flujo de sangre de manera natural y sin esfuerzo.</p>
+                        <h4 class="text-xl font-bold text-white mb-3">Puede producir una erección más firme</h4>
+                        <p class="text-gray-400 text-sm">Una erección adecuada requiere que el pene reciba suficiente sangre y pueda mantenerla dentro de los cuerpos cavernosos.</p>
                     </div>
 
-                    <!-- Punto 2 de la infografía -->
-                    <div class="bg-gray-900/40 border border-gray-800 p-8 rounded-2xl relative overflow-hidden group hover:bg-gray-800/60 hover:border-gray-600 transition-all">
-                        <div class="absolute -top-4 -right-4 p-4 opacity-5 text-8xl group-hover:scale-110 transition-transform duration-500"><i class="fas fa-heartbeat"></i></div>
+                    <div class="bg-gray-900/40 border border-gray-800 p-8 rounded-2xl relative overflow-hidden group hover:bg-gray-800/60 transition-all">
                         <div class="w-12 h-12 bg-primary/10 border border-primary/30 text-primary rounded-xl flex items-center justify-center text-xl mb-6 shadow-[0_0_15px_rgba(229,62,62,0.2)]">2</div>
-                        <h4 class="text-xl font-bold text-white mb-3 relative z-10">Mejora la circulación</h4>
-                        <p class="text-gray-400 relative z-10">Al dilatar los vasos, disminuye drásticamente la resistencia al flujo sanguíneo, lo que ayuda a mantener una presión arterial saludable.</p>
+                        <h4 class="text-xl font-bold text-white mb-3">Mejora la circulación necesaria para la erección</h4>
+                        <p class="text-gray-400 text-sm">Durante la excitación sexual, el organismo produce óxido nítrico (NO) en el tejido eréctil. El NO activa una vía que aumenta el GMPc, provocando relajación del músculo liso de los cuerpos cavernosos y permitiendo que entre más sangre al pene.</p>
                     </div>
 
-                    <!-- Punto 3 de la infografía -->
-                    <div class="bg-gray-900/40 border border-gray-800 p-8 rounded-2xl relative overflow-hidden group hover:bg-gray-800/60 hover:border-gray-600 transition-all">
-                        <div class="absolute -top-4 -right-4 p-4 opacity-5 text-8xl group-hover:scale-110 transition-transform duration-500"><i class="fas fa-lungs"></i></div>
+                    <div class="bg-gray-900/40 border border-gray-800 p-8 rounded-2xl relative overflow-hidden group hover:bg-gray-800/60 transition-all">
                         <div class="w-12 h-12 bg-primary/10 border border-primary/30 text-primary rounded-xl flex items-center justify-center text-xl mb-6 shadow-[0_0_15px_rgba(229,62,62,0.2)]">3</div>
-                        <h4 class="text-xl font-bold text-white mb-3 relative z-10">Aumenta la entrega de oxígeno</h4>
-                        <p class="text-gray-400 relative z-10">Facilita que más oxígeno y nutrientes críticos lleguen a los músculos y órganos vitales, mejorando enormemente tu rendimiento físico.</p>
+                        <h4 class="text-xl font-bold text-white mb-3">La erección no empieza en el pene</h4>
+                        <p class="text-gray-400 text-sm">Empieza con una compleja interacción entre cerebro, nervios, hormonas, vasos sanguíneos y tejido eréctil. El óxido nítrico es uno de los elementos fundamentales de la señal vascular.</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Sección de Beneficios -->
-    <section id="beneficios" class="py-24 bg-[#111] relative overflow-hidden">
-        <!-- Decoración de fondo -->
-        <div class="absolute top-0 right-0 w-1/3 h-1/3 bg-primary/10 blur-[100px] rounded-full pointer-events-none"></div>
-        <div class="absolute bottom-0 left-0 w-1/3 h-1/3 bg-blue-500/10 blur-[100px] rounded-full pointer-events-none"></div>
-
-        <div class="container mx-auto px-4 relative z-10">
-            <div class="text-center mb-16">
-                <span class="text-primary font-semibold tracking-wider text-sm uppercase">Transforma tu experiencia</span>
-                <h2 class="text-4xl md:text-5xl font-bold mt-2 mb-6">Beneficios que se Sienten</h2>
-            </div>
-
-            <div class="grid md:grid-cols-3 gap-8">
-                <!-- Beneficio 1 -->
-                <div class="glass-panel p-8 rounded-2xl hover:bg-gray-800/50 transition-colors group">
-                    <div class="w-16 h-16 bg-gradient-to-br from-primary to-red-900 rounded-xl flex items-center justify-center text-2xl mb-6 shadow-lg group-hover:scale-110 transition-transform">
-                        <i class="fas fa-fist-raised text-white"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold mb-3">Firmeza Incomparable</h3>
-                    <p class="text-gray-400">Al maximizar el flujo sanguíneo a los tejidos cavernosos, experimentas una firmeza que no sentías en años. Construye la confianza desde la base.</p>
-                </div>
-
-                <!-- Beneficio 2 -->
-                <div class="glass-panel p-8 rounded-2xl hover:bg-gray-800/50 transition-colors group relative overflow-hidden">
-                    <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary to-transparent"></div>
-                    <div class="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-900 rounded-xl flex items-center justify-center text-2xl mb-6 shadow-lg group-hover:scale-110 transition-transform">
-                        <i class="fas fa-stopwatch text-white"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold mb-3">Resistencia Prolongada</h3>
-                    <p class="text-gray-400">El aumento de oxígeno en la sangre no solo ayuda al inicio, sino que te proporciona el aguante necesario para prolongar el momento cumbre.</p>
-                </div>
-
-                <!-- Beneficio 3 -->
-                <div class="glass-panel p-8 rounded-2xl hover:bg-gray-800/50 transition-colors group">
-                    <div class="w-16 h-16 bg-gradient-to-br from-yellow-500 to-yellow-900 rounded-xl flex items-center justify-center text-2xl mb-6 shadow-lg group-hover:scale-110 transition-transform">
-                        <i class="fas fa-fire text-white"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold mb-3">Recuperación Rápida</h3>
-                    <p class="text-gray-400">Vuelve al ruedo más rápido. Una mejor circulación significa que los músculos y tejidos se recuperan a una velocidad sorprendente.</p>
-                </div>
-            </div>
-            
-            <!-- Banner CTA intermedio -->
-            <div class="mt-16 bg-gradient-to-r from-gray-900 to-black border border-gray-800 rounded-2xl p-8 md:p-12 flex flex-col md:flex-row items-center justify-between shadow-2xl">
-                <div class="md:w-2/3 mb-6 md:mb-0">
-                    <h3 class="text-2xl md:text-3xl font-bold mb-2">No dejes que el tiempo dicte tus reglas.</h3>
-                    <p class="text-gray-400">Toma el control de tu vitalidad hoy mismo con nuestra fórmula avanzada.</p>
-                </div>
-                <div class="md:w-1/3 text-right">
-                    <a href="#comprar" class="btn-primary inline-block w-full text-center text-white font-bold py-4 px-8 rounded-xl text-lg">
-                        OBTENER MI FRASCO
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Sección de Ingredientes -->
-    <section class="py-24 bg-[#0a0a0a]">
-        <div class="container mx-auto px-4">
-            <div class="text-center mb-16">
-                <h2 class="text-4xl md:text-5xl font-bold mb-4">Ingredientes de Élite</h2>
-                <p class="text-gray-400 max-w-2xl mx-auto">No ocultamos nada tras "mezclas patentadas". Estos son los precursores exactos de NITRIC OXIDE MAX probados clínicamente.</p>
-            </div>
-
-            <div class="grid md:grid-cols-2 gap-16 items-center">
-                <div class="space-y-8">
-                    <!-- L-Arginina -->
-                    <div class="flex gap-6 items-start border-l-2 border-gray-800 pl-6 pb-6 hover:border-primary transition-colors">
-                        <div class="bg-gray-800 rounded-full w-12 h-12 flex items-center justify-center font-bold text-xl flex-shrink-0 text-white">1</div>
-                        <div>
-                            <h4 class="text-xl font-bold text-white mb-2">L-Arginina Base</h4>
-                            <p class="text-gray-400">El precursor fundamental. Tu cuerpo convierte directamente este aminoácido en NITRIC OXIDE MAX, provocando una rápida apertura de los vasos sanguíneos.</p>
-                        </div>
-                    </div>
-                    
-                    <!-- L-Citrulina -->
-                    <div class="flex gap-6 items-start border-l-2 border-gray-800 pl-6 pb-6 hover:border-primary transition-colors">
-                        <div class="bg-gray-800 rounded-full w-12 h-12 flex items-center justify-center font-bold text-xl flex-shrink-0 text-white">2</div>
-                        <div>
-                            <h4 class="text-xl font-bold text-white mb-2">L-Citrulina Malato</h4>
-                            <p class="text-gray-400">La clave para la duración. Se convierte en Arginina en los riñones de forma sostenida, manteniendo niveles altos de NITRIC OXIDE MAX durante horas, no minutos.</p>
-                        </div>
-                    </div>
-
-                    <!-- Extracto de Raíz de Maca -->
-                    <div class="flex gap-6 items-start border-l-2 border-gray-800 pl-6 hover:border-primary transition-colors">
-                        <div class="bg-gray-800 rounded-full w-12 h-12 flex items-center justify-center font-bold text-xl flex-shrink-0 text-white">3</div>
-                        <div>
-                            <h4 class="text-xl font-bold text-white mb-2">Extracto de Remolacha</h4>
-                            <p class="text-gray-400">Rica en nitratos naturales. Actúa como un refuerzo inmediato, entregando materia prima cruda para una explosión inicial de vasodilatación.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Imagen Representativa -->
-                <div class="relative hidden md:block">
-                    <!-- Laboratorio / Cápsula explotando / Abstracto -->
-                    <img src="https://images.unsplash.com/photo-1610444585141-8bf88fde0c1e?q=80&w=800&auto=format&fit=crop" alt="Ciencia del Suplemento" class="rounded-2xl shadow-2xl border border-gray-800 object-cover h-[500px] w-full filter brightness-75 contrast-125">
-                    <div class="absolute inset-0 bg-primary mix-blend-overlay opacity-20 rounded-2xl"></div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Sección de Galería de Imágenes (Nuevos Contenedores) -->
-    <section class="py-20 bg-black">
+    <!-- Sección de Galería de Imágenes Adicionales -->
+    <section class="py-20 bg-black border-t border-gray-900">
         <div class="container mx-auto px-4">
             <div class="text-center mb-12">
                 <span class="text-primary font-semibold tracking-wider text-sm uppercase">Visualiza tu futuro</span>
@@ -369,216 +237,316 @@
             </div>
             
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                <!-- Contenedor de Imagen 1 -->
                 <div class="relative group overflow-hidden rounded-2xl shadow-lg aspect-[4/5] border border-gray-800">
-                    <!-- Placeholder: Hombre con vitalidad/energía -->
-                    <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=600&auto=format&fit=crop" alt="Energía y Vitalidad" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 filter grayscale group-hover:grayscale-0">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent opacity-80 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-                        <h4 class="text-xl font-bold text-white mb-1 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Fuerza Renovada</h4>
-                        <p class="text-sm text-primary opacity-0 group-hover:opacity-100 transition-opacity duration-300 delay-100">Energía inagotable</p>
+                    <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=600&auto=format&fit=crop" alt="Energía" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 filter grayscale group-hover:grayscale-0">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent flex flex-col justify-end p-6">
+                        <h4 class="text-xl font-bold text-white mb-1">Fuerza Renovada</h4>
+                        <p class="text-sm text-primary">Energía inagotable</p>
                     </div>
                 </div>
-
-                <!-- Contenedor de Imagen 2 -->
                 <div class="relative group overflow-hidden rounded-2xl shadow-lg aspect-[4/5] border border-gray-800">
-                    <!-- Placeholder: Pareja romántica/apasionada sutil -->
                     <img src="https://images.unsplash.com/photo-1518104593124-ac2eeb9a4ad8?q=80&w=600&auto=format&fit=crop" alt="Pasión" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 filter grayscale group-hover:grayscale-0">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent opacity-80 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-                        <h4 class="text-xl font-bold text-white mb-1 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Conexión Íntima</h4>
-                        <p class="text-sm text-primary opacity-0 group-hover:opacity-100 transition-opacity duration-300 delay-100">Momentos inolvidables</p>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent flex flex-col justify-end p-6">
+                        <h4 class="text-xl font-bold text-white mb-1">Conexión Íntima</h4>
+                        <p class="text-sm text-primary">Momentos inolvidables</p>
                     </div>
                 </div>
-
-                <!-- Contenedor de Imagen 3 -->
                 <div class="relative group overflow-hidden rounded-2xl shadow-lg aspect-[4/5] border border-gray-800">
-                    <!-- Placeholder: Rendimiento deportivo/físico -->
-                    <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=600&auto=format&fit=crop" alt="Rendimiento Físico" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 filter grayscale group-hover:grayscale-0">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent opacity-80 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-                        <h4 class="text-xl font-bold text-white mb-1 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Desempeño Pico</h4>
-                        <p class="text-sm text-primary opacity-0 group-hover:opacity-100 transition-opacity duration-300 delay-100">Resistencia máxima</p>
+                    <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=600&auto=format&fit=crop" alt="Rendimiento" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 filter grayscale group-hover:grayscale-0">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent flex flex-col justify-end p-6">
+                        <h4 class="text-xl font-bold text-white mb-1">Desempeño Pico</h4>
+                        <p class="text-sm text-primary">Resistencia máxima</p>
                     </div>
                 </div>
-
-                <!-- Contenedor de Imagen 4 -->
                 <div class="relative group overflow-hidden rounded-2xl shadow-lg aspect-[4/5] border border-gray-800">
-                    <!-- Placeholder: Hombre con confianza/éxito -->
-                    <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=600&auto=format&fit=crop" alt="Confianza Absoluta" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 filter grayscale group-hover:grayscale-0">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent opacity-80 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-                        <h4 class="text-xl font-bold text-white mb-1 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Confianza Absoluta</h4>
-                        <p class="text-sm text-primary opacity-0 group-hover:opacity-100 transition-opacity duration-300 delay-100">Seguridad en ti mismo</p>
+                    <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=600&auto=format&fit=crop" alt="Confianza" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 filter grayscale group-hover:grayscale-0">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent flex flex-col justify-end p-6">
+                        <h4 class="text-xl font-bold text-white mb-1">Confianza Absoluta</h4>
+                        <p class="text-sm text-primary">Seguridad en ti mismo</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Prueba Social / Testimonios -->
-    <section class="py-20 bg-[#111] border-y border-gray-800">
+    <!-- Sección de Testimonios -->
+    <section class="py-20 bg-[#0c0c0c] border-y border-gray-900">
         <div class="container mx-auto px-4">
-            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Lo que dicen otros hombres</h2>
-            
-            <div class="grid md:grid-cols-3 gap-6">
-                <!-- Testimonio 1 -->
-                <div class="bg-gray-900 p-6 rounded-xl border border-gray-800">
-                    <div class="flex text-accent mb-4">
-                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                    </div>
-                    <p class="text-gray-300 mb-6 italic">"A mis 45 años, había empezado a notar que las cosas no eran como antes. Esto no es magia, es pura biología. Siento el cambio en el flujo sanguíneo casi a los 30 minutos. La firmeza ha vuelto."</p>
+            <h2 class="text-3xl font-bold text-center mb-12">Lo que dicen hombres reales en Colombia</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-900/80 p-6 rounded-xl border border-gray-800">
+                    <div class="flex text-yellow-400 mb-3 text-sm"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="text-gray-300 text-sm mb-6 italic">"A mis 48 años sentía que las cosas iban en picada. Tomar la cápsula en la noche cambió todo. Mis encuentros volvieron a ser como antes."</p>
                     <div class="flex items-center gap-3">
-                        <div class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center font-bold text-gray-400">C</div>
-                        <div>
-                            <div class="font-bold text-white">Carlos M.</div>
-                            <div class="text-xs text-gray-500">Cliente Verificado</div>
-                        </div>
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=150&auto=format&fit=crop" alt="Carlos M." class="w-12 h-12 rounded-full object-cover border-2 border-primary">
+                        <div><div class="font-bold text-white text-sm">Carlos M.</div><div class="text-xs text-green-400">✓ Cliente Verificado (Bogotá)</div></div>
                     </div>
                 </div>
-
-                <!-- Testimonio 2 -->
-                <div class="bg-gray-900 p-6 rounded-xl border border-gray-800">
-                    <div class="flex text-accent mb-4">
-                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                    </div>
-                    <p class="text-gray-300 mb-6 italic">"He probado muchas cosas, pero la combinación de L-Citrulina y Arginina aquí es perfecta. No me da dolores de cabeza y el rendimiento con mi pareja ha mejorado un 200%. Altamente recomendado."</p>
+                <div class="bg-gray-900/80 p-6 rounded-xl border border-gray-800">
+                    <div class="flex text-yellow-400 mb-3 text-sm"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="text-gray-300 text-sm mb-6 italic">"El pago contraentrega me dio total confianza. El producto llegó súper discreto y los resultados se notan desde la primera semana."</p>
                     <div class="flex items-center gap-3">
-                        <div class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center font-bold text-gray-400">J</div>
-                        <div>
-                            <div class="font-bold text-white">Javier R.</div>
-                            <div class="text-xs text-gray-500">Cliente Verificado</div>
-                        </div>
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=150&auto=format&fit=crop" alt="Javier R." class="w-12 h-12 rounded-full object-cover border-2 border-primary">
+                        <div><div class="font-bold text-white text-sm">Javier R.</div><div class="text-xs text-green-400">✓ Cliente Verificado (Medellín)</div></div>
                     </div>
                 </div>
-
-                <!-- Testimonio 3 -->
-                <div class="bg-gray-900 p-6 rounded-xl border border-gray-800">
-                    <div class="flex text-accent mb-4">
-                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
-                    </div>
-                    <p class="text-gray-300 mb-6 italic">"Soy escéptico por naturaleza, pero leí los estudios sobre NITRIC OXIDE MAX y decidí probar esta marca. La diferencia en la congestión y sensibilidad es innegable. Volveré a comprar."</p>
+                <div class="bg-gray-900/80 p-6 rounded-xl border border-gray-800">
+                    <div class="flex text-yellow-400 mb-3 text-sm"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                    <p class="text-gray-300 text-sm mb-6 italic">"Probé pastillas químicas antes y los dolores de cabeza eran horribles. Con NITRIC OXIDE MAX todo es natural y efectivo."</p>
                     <div class="flex items-center gap-3">
-                        <div class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center font-bold text-gray-400">D</div>
-                        <div>
-                            <div class="font-bold text-white">Diego S.</div>
-                            <div class="text-xs text-gray-500">Cliente Verificado</div>
-                        </div>
+                        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=150&auto=format&fit=crop" alt="Diego S." class="w-12 h-12 rounded-full object-cover border-2 border-primary">
+                        <div><div class="font-bold text-white text-sm">Diego S.</div><div class="text-xs text-green-400">✓ Cliente Verificado (Cali)</div></div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Sección de Compra / Precios -->
-    <section id="comprar" class="py-24 bg-[#0a0a0a] relative">
-        <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjOiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxwYXRoIGQ9Ik0zNiAzNHYtNGgtMnY0aC00djJoNHY0aDJ2LTRoNHYtMmgtNHptMC0zMFYwaC0ydjRoLTR2Mmg0djRoMnYtNGg0VjRoLTR6TTYuNiAyNy4ybC0yLjgtMi44LTEuNCAxLjQgMi44IDIuOC0yLjggMi44IDEuNCAxLjQgMi44LTIuOCAyLjggMi44IDEuNC0xLjQtMi44LTIuOCAyLjgtMi44LTEuNC0xLjQtMi44IDIuOHpNNDggMjIuMkw0NS4yIDE5LjRsLTEuNCAxLjQgMi44IDIuOC0yLjggMi44IDEuNCAxLjQgMi44LTIuOCAyLjggMi44IDEuNC0xLjQtMi44LTIuOCAyLjgtMi44LTEuNC0xLjQtMi44IDIuOHpNMjcuMiA2LjZsLTIuOC0yLjgtMS40IDEuNCAyLjggMi44LTIuOCAyLjggMS40IDEuNCAyLjgtMi44IDIuOCAyLjggMS40LTEuNC0yLjgtMi44IDIuOC0yLjgtMS40LTEuNC0yLjggMi44eiIgZmlsbD0iIzMzMyIgZmlsbC1vcGFjaXR5PSIwLjE1Ii8+PC9nPjwvc3ZnPg==')]"></div>
-        
-        <div class="container mx-auto px-4 relative z-10">
+    <!-- Sección de Precios -->
+    <section class="py-24 bg-black">
+        <div class="container mx-auto px-4 max-w-5xl">
             <div class="text-center mb-16">
-                <h2 class="text-4xl md:text-6xl font-extrabold mb-4 uppercase">Elige tu <span class="text-primary">Potencia</span></h2>
-                <p class="text-xl text-gray-400">Garantía de devolución de 60 días. Sin preguntas.</p>
+                <span class="text-primary font-semibold tracking-wider text-sm uppercase">Oferta por tiempo limitado</span>
+                <h2 class="text-3xl sm:text-5xl font-extrabold mt-2 mb-4">Elige Tu Tratamiento</h2>
+                <p class="text-gray-400 text-sm sm:text-base">Garantía de satisfacción de 60 días. Paga al recibir en la puerta de tu casa.</p>
             </div>
 
-            <div class="flex flex-col lg:flex-row justify-center items-center gap-8 max-w-6xl mx-auto">
-                
-                <!-- Paquete Básico -->
-                <div class="w-full lg:w-1/3 bg-gray-900 rounded-2xl border border-gray-800 p-8 flex flex-col hover:border-gray-600 transition-colors">
-                    <h3 class="text-2xl font-bold text-gray-300 mb-2">Prueba</h3>
-                    <div class="text-gray-500 mb-6">Suministro para 1 mes</div>
-                    <div class="text-4xl font-bold mb-6">$49<span class="text-lg text-gray-500 font-normal">/frasco</span></div>
-                    
-                    <ul class="space-y-4 mb-8 flex-grow">
-                        <li class="flex items-center gap-3 text-gray-300"><i class="fas fa-check text-green-500"></i> 1 Frasco (60 cápsulas)</li>
-                        <li class="flex items-center gap-3 text-gray-300"><i class="fas fa-check text-green-500"></i> Envío estándar</li>
-                        <li class="flex items-center gap-3 text-gray-300"><i class="fas fa-check text-green-500"></i> Acceso a guía digital</li>
+            <div class="grid lg:grid-cols-3 gap-8 items-center">
+                <!-- Paquete Individual -->
+                <div class="bg-gray-900 border border-gray-800 p-8 rounded-2xl">
+                    <h3 class="text-xl font-bold text-gray-300 mb-2">Frasco Individual</h3>
+                    <p class="text-gray-500 text-xs mb-4">Suministro para 1 mes</p>
+                    <div class="text-3xl font-extrabold mb-6">$129.900 <span class="text-xs text-gray-500 font-normal">COP</span></div>
+                    <ul class="space-y-3 text-sm text-gray-300 mb-8">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> 1 Frasco (60 cápsulas)</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Envío estándar disponible</li>
                     </ul>
-                    
-                    <button class="w-full py-4 rounded-xl font-bold text-white bg-gray-800 hover:bg-gray-700 transition-colors border border-gray-600">
-                        Añadir al Carrito
-                    </button>
+                    <a href="#formulario-pedido" class="block text-center py-3 rounded-xl font-bold text-white bg-gray-800 hover:bg-gray-700 transition-colors border border-gray-700">Seleccionar</a>
                 </div>
 
-                <!-- Paquete Popular (Destacado) -->
-                <div class="w-full lg:w-1/3 bg-gradient-to-b from-gray-900 to-[#1a0f0f] rounded-2xl border-2 border-primary p-8 flex flex-col relative transform lg:-translate-y-4 shadow-[0_0_40px_rgba(229,62,62,0.15)]">
+                <!-- Paquete Destacado (Más Popular) -->
+                <div class="bg-gradient-to-b from-gray-900 to-[#1a0f0f] border-2 border-primary p-8 rounded-2xl relative shadow-[0_0_30px_rgba(229,62,62,0.2)] transform lg:-translate-y-4">
                     <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary text-white text-xs font-bold uppercase tracking-widest py-1 px-4 rounded-full">
-                        Más Popular - Ahorra 30%
+                        Más Popular - Ahorro 30%
                     </div>
-                    <h3 class="text-2xl font-bold text-white mb-2">Máximo Rendimiento</h3>
-                    <div class="text-gray-400 mb-6">Suministro para 3 meses</div>
-                    <div class="text-5xl font-extrabold text-white mb-2">$34<span class="text-xl text-gray-500 font-normal">/frasco</span></div>
-                    <div class="text-sm text-primary font-semibold mb-6">Total: $102 (Ahorras $45)</div>
-                    
-                    <ul class="space-y-4 mb-8 flex-grow">
-                        <li class="flex items-center gap-3 text-white font-medium"><i class="fas fa-check text-primary"></i> 3 Frascos (180 cápsulas)</li>
-                        <li class="flex items-center gap-3 text-white"><i class="fas fa-check text-primary"></i> Envío GRATIS prioritario</li>
-                        <li class="flex items-center gap-3 text-white"><i class="fas fa-check text-primary"></i> Guía "Nutrición para la Vitalidad"</li>
-                        <li class="flex items-center gap-3 text-white"><i class="fas fa-check text-primary"></i> Soporte VIP 24/7</li>
+                    <h3 class="text-2xl font-bold text-white mb-2">Tratamiento Trimestral</h3>
+                    <p class="text-gray-400 text-xs mb-4">Suministro para 3 meses</p>
+                    <div class="text-4xl font-extrabold text-white mb-2">$299.900 <span class="text-xs text-gray-400 font-normal">COP</span></div>
+                    <p class="text-xs text-primary font-semibold mb-6">¡Envío GRATIS + Pago Contraentrega!</p>
+                    <ul class="space-y-3 text-sm text-white mb-8">
+                        <li><i class="fas fa-check text-primary mr-2"></i> 3 Frascos (180 cápsulas)</li>
+                        <li><i class="fas fa-check text-primary mr-2"></i> Envío prioritario sin costo</li>
+                        <li><i class="fas fa-check text-primary mr-2"></i> Guía digital de salud vascular</li>
                     </ul>
-                    
-                    <button class="btn-primary w-full py-4 rounded-xl font-bold text-white text-lg shadow-[0_0_20px_rgba(229,62,62,0.4)] animate-pulse">
-                        COMPRAR AHORA
-                    </button>
-                    <div class="text-center text-xs text-gray-500 mt-4 flex items-center justify-center gap-2">
-                        <i class="fas fa-lock"></i> Pago 100% Seguro
-                    </div>
+                    <a href="#formulario-pedido" class="btn-primary block text-center py-4 rounded-xl font-bold text-white text-base shadow-lg animate-pulse">
+                        ¡QUIERO ESTE PAQUETE!
+                    </a>
                 </div>
 
-                <!-- Paquete Avanzado -->
-                <div class="w-full lg:w-1/3 bg-gray-900 rounded-2xl border border-gray-800 p-8 flex flex-col hover:border-gray-600 transition-colors">
-                    <h3 class="text-2xl font-bold text-gray-300 mb-2">Transformación Total</h3>
-                    <div class="text-gray-500 mb-6">Suministro para 6 meses</div>
-                    <div class="text-4xl font-bold mb-2">$29<span class="text-lg text-gray-500 font-normal">/frasco</span></div>
-                    <div class="text-sm text-green-500 font-semibold mb-6">Total: $174 (Ahorras $120)</div>
-                    
-                    <ul class="space-y-4 mb-8 flex-grow">
-                        <li class="flex items-center gap-3 text-gray-300"><i class="fas fa-check text-green-500"></i> 6 Frascos (360 cápsulas)</li>
-                        <li class="flex items-center gap-3 text-gray-300"><i class="fas fa-check text-green-500"></i> Envío GRATIS estándar</li>
-                        <li class="flex items-center gap-3 text-gray-300"><i class="fas fa-check text-green-500"></i> Acceso a todos los bonos</li>
+                <!-- Paquete Transformación -->
+                <div class="bg-gray-900 border border-gray-800 p-8 rounded-2xl">
+                    <h3 class="text-xl font-bold text-gray-300 mb-2">Transformación Total</h3>
+                    <p class="text-gray-500 text-xs mb-4">Suministro para 6 meses</p>
+                    <div class="text-3xl font-extrabold mb-6">$499.900 <span class="text-xs text-gray-500 font-normal">COP</span></div>
+                    <ul class="space-y-3 text-sm text-gray-300 mb-8">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> 6 Frascos (360 cápsulas)</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Envío GRATIS nacional</li>
                     </ul>
-                    
-                    <button class="w-full py-4 rounded-xl font-bold text-white bg-gray-800 hover:bg-gray-700 transition-colors border border-gray-600">
-                        Añadir al Carrito
-                    </button>
+                    <a href="#formulario-pedido" class="block text-center py-3 rounded-xl font-bold text-white bg-gray-800 hover:bg-gray-700 transition-colors border border-gray-700">Seleccionar</a>
                 </div>
-
             </div>
-            
-            <!-- Logos de pago -->
-            <div class="mt-12 flex justify-center gap-4 text-gray-500 text-3xl">
-                <i class="fab fa-cc-visa hover:text-white transition-colors"></i>
-                <i class="fab fa-cc-mastercard hover:text-white transition-colors"></i>
-                <i class="fab fa-cc-amex hover:text-white transition-colors"></i>
-                <i class="fab fa-cc-paypal hover:text-white transition-colors"></i>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE FORMULARIO DE PEDIDO Y DOMICILIO (PAGO CONTRAENTREGA) -->
+    <section id="formulario-pedido" class="py-24 bg-[#0a0a0a] border-t border-gray-800">
+        <div class="container mx-auto px-4 max-w-2xl">
+            <div class="glass-panel p-8 sm:p-12 rounded-3xl border border-primary/40 shadow-2xl relative">
+                <div class="absolute -top-5 left-1/2 -translate-x-1/2 bg-primary text-white text-xs sm:text-sm font-bold uppercase tracking-wider py-1.5 px-6 rounded-full shadow-lg">
+                    🔒 Pago 100% Seguro al Recibir en Casa
+                </div>
+
+                <div class="text-center mt-4 mb-8">
+                    <h2 class="text-3xl font-extrabold mb-2">Completa tus datos de envío</h2>
+                    <p class="text-gray-400 text-sm">Sin tarjetas de crédito. Pagas en efectivo al mensajero cuando te entregue el paquete.</p>
+                </div>
+
+                <form id="checkout-form" onsubmit="handleOrderSubmission(event)" class="space-y-6">
+                    <div>
+                        <label class="block text-sm font-semibold mb-2 text-gray-300">Selecciona tu Paquete / Tratamiento:</label>
+                        <select id="paquete" class="w-full bg-gray-900 border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-primary">
+                            <option value="Tratamiento Trimestral (3 Frascos) - $299.900">Tratamiento Trimestral (3 Frascos) - $299.900 (¡Más Popular + Envío Gratis!)</option>
+                            <option value="Frasco Individual (1 Mes) - $129.900">Frasco Individual (1 Mes) - $129.900</option>
+                            <option value="Transformación Total (6 Frascos) - $499.900">Transformación Total (6 Frascos) - $499.900</option>
+                        </select>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-semibold mb-2 text-gray-300">Nombre y Apellido</label>
+                            <input type="text" id="nombre" required placeholder="Ej. Carlos Mendoza" class="w-full bg-gray-900 border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-primary">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-2 text-gray-300">Número de Celular (WhatsApp)</label>
+                            <input type="tel" id="telefono" required placeholder="Ej. 3015160518" class="w-full bg-gray-900 border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-primary">
+                        </div>
+                    </div>
+
+                    <!-- SELECTORES DINÁMICOS DE COLOMBIA: DEPARTAMENTO Y CIUDAD -->
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-semibold mb-2 text-gray-300">Departamento de Colombia</label>
+                            <select id="departamento" required onchange="actualizarCiudades()" class="w-full bg-gray-900 border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-primary">
+                                <option value="">Selecciona un departamento...</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-2 text-gray-300">Ciudad / Municipio</label>
+                            <select id="ciudad" required class="w-full bg-gray-900 border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-primary">
+                                <option value="">Primero selecciona un departamento</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold mb-2 text-gray-300">Dirección Exacta de Entrega</label>
+                        <input type="text" id="direccion" required placeholder="Ej. Calle 45 # 20-10, Apto 302" class="w-full bg-gray-900 border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-primary">
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold mb-2 text-gray-300">Observaciones (Opcional)</label>
+                        <input type="text" id="observaciones" placeholder="Ej. Entregar en portería, color de casa..." class="w-full bg-gray-900 border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-primary">
+                    </div>
+
+                    <button type="submit" class="btn-primary w-full text-white font-extrabold py-4 px-8 rounded-xl text-lg shadow-xl uppercase tracking-wider flex items-center justify-center gap-2 cursor-pointer">
+                        HACER PEDIDO <i class="fas fa-check-circle"></i>
+                    </button>
+
+                    <div class="text-center text-xs text-gray-500 flex items-center justify-center gap-2 pt-2">
+                        <i class="fas fa-shipping-fast text-primary"></i> Despacho discreto en caja sellada sin logotipos externos.
+                    </div>
+                </form>
             </div>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="bg-black py-12 border-t border-gray-900 text-center text-gray-500">
-        <div class="container mx-auto px-4">
-            <h2 class="text-2xl font-bold text-white mb-6 uppercase tracking-widest"><span class="text-primary">NITRO</span>MAX</h2>
-            <div class="flex flex-wrap justify-center gap-6 mb-8 text-sm">
-                <a href="#" class="hover:text-white transition-colors">Términos y Condiciones</a>
-                <a href="#" class="hover:text-white transition-colors">Política de Privacidad</a>
-                <a href="#" class="hover:text-white transition-colors">Política de Reembolso</a>
-                <a href="#" class="hover:text-white transition-colors">Contacto</a>
-            </div>
-            
-            <p class="text-xs max-w-3xl mx-auto leading-relaxed mb-6">
-                *Estas declaraciones no han sido evaluadas por la Administración de Alimentos y Medicamentos. Este producto no está destinado a diagnosticar, tratar, curar o prevenir ninguna enfermedad. Los resultados pueden variar. Consulte a su médico antes de comenzar cualquier programa de suplementos, especialmente si tiene una condición médica preexistente.
+    <footer class="bg-[#050505] py-12 border-t border-gray-900 text-center text-gray-500 text-xs">
+        <div class="container mx-auto px-4 max-w-3xl">
+            <h2 class="text-xl font-bold text-white mb-4 uppercase tracking-widest"><span class="text-primary">NITRO</span>MAX</h2>
+            <p class="mb-4 leading-relaxed">
+                *Estas declaraciones no han sido evaluadas por el INVIMA. Este producto es un suplemento dietario, no un medicamento y no suple una alimentación equilibrada. Resultados pueden variar según cada organismo.
             </p>
-            
-            <p class="text-sm">&copy; 2026 NitroMax. Todos los derechos reservados.</p>
+            <p>&copy; 2026 Kaivie Productos. Todos los derechos reservados. Contacto: WhatsApp 301 516 0518</p>
         </div>
     </footer>
 
-    <!-- Script simple para smooth scrolling -->
+    <!-- Script de Departamentos y Ciudades de Colombia + Envío a WhatsApp y Correo -->
     <script>
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                document.querySelector(this.getAttribute('href')).scrollIntoView({
-                    behavior: 'smooth'
+        // Base de datos completa de departamentos y ciudades de Colombia
+        const colombiaData = {
+            "Amazonas": ["Leticia", "Puerto Nariño"],
+            "Antioquia": ["Medellín", "Bello", "Itagüí", "Envigado", "Rionegro", "Apartadó", "Turbo", "Sabaneta", "Copacabana", "La Estrella"],
+            "Arauca": ["Arauca", "Arauquita", "Saravena", "Tame"],
+            "Atlántico": ["Barranquilla", "Soledad", "Malambo", "Puerto Colombia", "Baranoa", "Sabanalarga"],
+            "Bolívar": ["Cartagena de Indias", "Magangué", "Turbaco", "Arjona", "El Carmen de Bolívar"],
+            "Boyacá": ["Tunja", "Duitama", "Sogamoso", "Chiquinquirá", "Paipa", "Puerto Boyacá"],
+            "Caldas": ["Manizales", "La Dorada", "Chinchiná", "Villamaría", "Riosucio"],
+            "Caquetá": ["Florencia", "San Vicente del Caguán", "Morelia"],
+            "Casanare": ["Yopal", "Aguazul", "Villanueva", "Pore"],
+            "Cauca": ["Popayán", "Santander de Quilichao", "Puerto Tejada", "Patía"],
+            "Cesar": ["Valledupar", "Aguachica", "Codazzi", "Bosconia", "Curumaní"],
+            "Chocó": ["Quibdó", "Istmina", "Tadó", "Acandí"],
+            "Córdoba": ["Montería", "Cereté", "Sahagún", "Lorica", "Tierralta", "Montelíbano"],
+            "Cundinamarca": ["Bogotá D.C.", "Soacha", "Fusagasugá", "Facatativá", "Chía", "Zipaquirá", "Mosquera", "Madrid", "Funza", "Girardot"],
+            "Guainía": ["Inírida"],
+            "Guaviare": ["San José del Guaviare"],
+            "Huila": ["Neiva", "Pitalito", "Garzón", "La Plata"],
+            "La Guajira": ["Riohacha", "Maicao", "Uribia", "San Juan del Cesar"],
+            "Magdalena": ["Santa Marta", "Ciénaga", "Zona Bananera", "Fundación", "Plato"],
+            "Meta": ["Villavicencio", "Acacías", "Granada", "Puerto López", "San Martín"],
+            "Nariño": ["Pasto", "Tumaco", "Ipiales", "Túquerres"],
+            "Norte de Santander": ["Cúcuta", "Ocaña", "Villa del Rosario", "Los Patios", "Pamplona"],
+            "Putumayo": ["Mocoa", "Puerto Asís", "Orito", "Villagarzón"],
+            "Quindío": ["Armenia", "Calarcá", "La Tebaida", "Montenegro", "Quimbaya"],
+            "Risaralda": ["Pereira", "Dosquebradas", "Santa Rosa de Cabal", "La Virginia"],
+            "San Andrés y Providencia": ["San Andrés", "Providencia"],
+            "Santander": ["Bucaramanga", "Floridablanca", "Girón", "Piedecuesta", "Barrancabermeja", "San Gil", "Socorro"],
+            "Sucre": ["Sincelejo", "Corozal", "San Marcos", "Tolú"],
+            "Tolima": ["Ibagué", "Espinal", "Melgar", "Lérida", "Honda", "Chaparral"],
+            "Valle del Cauca": ["Cali", "Palmira", "Buenaventura", "Tuluá", "Buga", "Cartago", "Jamundí", "Yumbo", "Candelaria"],
+            "Vaupés": ["Mitú"],
+            "Vichada": ["Puerto Carreño"]
+        };
+
+        // Cargar departamentos al iniciar la página
+        window.onload = function() {
+            const selectDep = document.getElementById('departamento');
+            for (let dep in colombiaData) {
+                let option = document.createElement('option');
+                option.value = dep;
+                option.text = dep;
+                selectDep.appendChild(option);
+            }
+        };
+
+        // Actualizar ciudades según el departamento seleccionado
+        function actualizarCiudades() {
+            const depSeleccionado = document.getElementById('departamento').value;
+            const selectCiudad = document.getElementById('ciudad');
+            
+            // Limpiar ciudades anteriores
+            selectCiudad.innerHTML = '<option value="">Selecciona una ciudad...</option>';
+            
+            if (depSeleccionado && colombiaData[depSeleccionado]) {
+                colombiaData[depSeleccionado].forEach(ciudad => {
+                    let option = document.createElement('option');
+                    option.value = ciudad;
+                    option.text = ciudad;
+                    selectCiudad.appendChild(option);
                 });
-            });
-        });
+            }
+        }
+
+        // Manejar el envío del pedido y redirección a WhatsApp / Correo
+        function handleOrderSubmission(event) {
+            event.preventDefault();
+
+            // Capturar datos del formulario
+            const paquete = document.getElementById('paquete').value;
+            const nombre = document.getElementById('nombre').value;
+            const telefono = document.getElementById('telefono').value;
+            const departamento = document.getElementById('departamento').value;
+            const ciudad = document.getElementById('ciudad').value;
+            const direccion = document.getElementById('direccion').value;
+            const observaciones = document.getElementById('observaciones').value || 'Ninguna';
+
+            // Construir mensaje estructurado para WhatsApp y Correo
+            const mensaje = `🛒 *NUEVO PEDIDO - NITRIC OXIDE MAX*%0A%0A` +
+                            `📦 *Paquete:* ${paquete}%0A` +
+                            `👤 *Cliente:* ${nombre}%0A` +
+                            `📱 *Celular:* ${telefono}%0A` +
+                            `📍 *Departamento:* ${departamento}%0A` +
+                            `🏙️ *Ciudad:* ${ciudad}%0A` +
+                            `🏠 *Dirección:* ${direccion}%0A` +
+                            `📝 *Observaciones:* ${observaciones}%0A%0A` +
+                            `_¡Por favor confirmar despacho contraentrega!_`;
+
+            const emailSubject = encodeURIComponent("Nuevo Pedido Recibido - NITRIC OXIDE MAX");
+            const emailBody = encodeURIComponent(`Nuevo pedido de domicilio:\n\nPaquete: ${paquete}\nCliente: ${nombre}\nCelular: ${telefono}\nDepartamento: ${departamento}\nCiudad: ${ciudad}\nDirección: ${direccion}\nObservaciones: ${observaciones}`);
+            
+            // Enlace oficial de WhatsApp
+            const whatsappUrl = `https://wa.me/573005672995?text=${mensaje}`;
+            
+            // Intentar abrir correo de respaldo en segundo plano
+            setTimeout(() => {
+                window.open(`mailto:kaivieproductos@gmail.com?subject=${emailSubject}&body=${emailBody}`, '_blank');
+            }, 500);
+
+            // Redirigir a WhatsApp
+            window.location.href = whatsappUrl;
+        }
     </script>
+
 </body>
 </html>
